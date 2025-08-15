@@ -1,0 +1,15 @@
+version: '3.4'
+
+services:
+  backedkestrel:
+    image: ${DOCKER_REGISTRY-}backedkestrel
+    build:
+      context: .
+      dockerfile: BackedKestrel/Dockerfile
+
+  smgaiblazorserver:
+    image: ${DOCKER_REGISTRY-}smgaiblazorserver
+    build:
+      context: .
+      dockerfile: SMGAIBlazorServer/Dockerfile
+

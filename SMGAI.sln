@@ -1,0 +1,60 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.810.25
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9344BDBB-3E7F-41FC-A0DD-8665D75EE146}") = "SMGAI", "SMGAI\SMGAI.mdproj", "{5C03F664-EDCC-4519-B933-9BBE22C58F75}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SMGAIGTK", "SMGAIGTK\SMGAIGTK.csproj", "{5EE94A2E-7E8F-4D9F-9C7A-4D834401C45F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "SMGAIBlazorServer", "SMGAIBlazorServer\SMGAIBlazorServer.csproj", "{8CAFD88F-28F1-41A9-A348-5DCCC66C3B2F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BackedKestrel", "BackedKestrel\BackedKestrel.csproj", "{73AB2790-1D5E-41C7-B142-5BC59F1F07D1}"
+EndProject
+Project("{E53339B2-1760-4266-BCC7-CA923CBCF16C}") = "docker-compose", "docker-compose.dcproj", "{B230866D-7576-4244-AC4B-2036DE1BF946}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Default|Any CPU = Default|Any CPU
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{5C03F664-EDCC-4519-B933-9BBE22C58F75}.Default|Any CPU.ActiveCfg = Default|Any CPU
+		{5C03F664-EDCC-4519-B933-9BBE22C58F75}.Default|Any CPU.Build.0 = Default|Any CPU
+		{5C03F664-EDCC-4519-B933-9BBE22C58F75}.Debug|Any CPU.ActiveCfg = Default|Any CPU
+		{5C03F664-EDCC-4519-B933-9BBE22C58F75}.Debug|Any CPU.Build.0 = Default|Any CPU
+		{5C03F664-EDCC-4519-B933-9BBE22C58F75}.Release|Any CPU.ActiveCfg = Default|Any CPU
+		{5C03F664-EDCC-4519-B933-9BBE22C58F75}.Release|Any CPU.Build.0 = Default|Any CPU
+		{5EE94A2E-7E8F-4D9F-9C7A-4D834401C45F}.Default|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EE94A2E-7E8F-4D9F-9C7A-4D834401C45F}.Default|Any CPU.Build.0 = Debug|Any CPU
+		{5EE94A2E-7E8F-4D9F-9C7A-4D834401C45F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EE94A2E-7E8F-4D9F-9C7A-4D834401C45F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EE94A2E-7E8F-4D9F-9C7A-4D834401C45F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EE94A2E-7E8F-4D9F-9C7A-4D834401C45F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{8CAFD88F-28F1-41A9-A348-5DCCC66C3B2F}.Default|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CAFD88F-28F1-41A9-A348-5DCCC66C3B2F}.Default|Any CPU.Build.0 = Debug|Any CPU
+		{8CAFD88F-28F1-41A9-A348-5DCCC66C3B2F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{8CAFD88F-28F1-41A9-A348-5DCCC66C3B2F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{8CAFD88F-28F1-41A9-A348-5DCCC66C3B2F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{8CAFD88F-28F1-41A9-A348-5DCCC66C3B2F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{73AB2790-1D5E-41C7-B142-5BC59F1F07D1}.Default|Any CPU.ActiveCfg = Debug|Any CPU
+		{73AB2790-1D5E-41C7-B142-5BC59F1F07D1}.Default|Any CPU.Build.0 = Debug|Any CPU
+		{73AB2790-1D5E-41C7-B142-5BC59F1F07D1}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{73AB2790-1D5E-41C7-B142-5BC59F1F07D1}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{73AB2790-1D5E-41C7-B142-5BC59F1F07D1}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{73AB2790-1D5E-41C7-B142-5BC59F1F07D1}.Release|Any CPU.Build.0 = Release|Any CPU
+		{B230866D-7576-4244-AC4B-2036DE1BF946}.Default|Any CPU.ActiveCfg = Debug|Any CPU
+		{B230866D-7576-4244-AC4B-2036DE1BF946}.Default|Any CPU.Build.0 = Debug|Any CPU
+		{B230866D-7576-4244-AC4B-2036DE1BF946}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{B230866D-7576-4244-AC4B-2036DE1BF946}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{B230866D-7576-4244-AC4B-2036DE1BF946}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{B230866D-7576-4244-AC4B-2036DE1BF946}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {A568F900-B4C9-49DA-B16B-D52F095766D2}
+	EndGlobalSection
+EndGlobal
