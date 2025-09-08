@@ -23,10 +23,7 @@
             return quillControl.innerHTML;
         },
         loadQuillContent: function (quillControl, quillContent) {
-            // Assuming quillContent is a string of HTML
             quillControl.innerHTML = quillContent;
-            // If you want to use Quill's API to set contents, you need to convert it to Delta:
-            //quillControl.setContents(delta, 'api');
         }
 
     };
